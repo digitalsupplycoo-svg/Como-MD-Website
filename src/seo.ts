@@ -128,6 +128,17 @@ export function getHead(route: Route, siteUrl: string): Head {
     };
   }
 
+  if (route.page === 'staff') {
+    return {
+      path: '/staff',
+      title: 'COMO MD STAFF',
+      description: 'Private employee system.',
+      image: defaultImage,
+      noindex: true,
+      jsonLd: [],
+    };
+  }
+
   if (route.page === 'notfound') {
     return {
       path: '/404',

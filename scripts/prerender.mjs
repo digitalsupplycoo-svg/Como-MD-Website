@@ -31,6 +31,10 @@ for (const urlPath of paths) {
 }
 fs.writeFileSync(path.join(dist, '404.html'), page('/404'));
 
+// Staff area: an empty, noindex shell. /staff/* is rewritten to it in vercel.json; the app draws the screens.
+fs.mkdirSync(path.join(dist, 'staff'), { recursive: true });
+fs.writeFileSync(path.join(dist, 'staff', 'index.html'), page('/staff'));
+
 if (siteUrl) {
   const urls = paths.map((p) => `  <url><loc>${siteUrl}${p}</loc></url>`);
   fs.writeFileSync(
@@ -44,7 +48,7 @@ ${urls.join('\n')}
 }
 fs.writeFileSync(
   path.join(dist, 'robots.txt'),
-  `User-agent: *\nAllow: /\n${siteUrl ? `\nSitemap: ${siteUrl}/sitemap.xml\n` : ''}`,
+  `User-agent: *\nAllow: /\nDisallow: /staff\nDisallow: /api/\n${siteUrl ? `\nSitemap: ${siteUrl}/sitemap.xml\n` : ''}`,
 );
 
 fs.rmSync(path.join(root, 'dist-server'), { recursive: true, force: true });
