@@ -15,6 +15,7 @@ export type Route =
   | { page: 'home'; path: string }
   | { page: 'materials'; path: string }
   | { page: 'product'; path: string; slug: string }
+  | { page: 'staff'; path: string }
   | { page: 'notfound'; path: string };
 
 /** Turns a URL path into a page. */
@@ -23,6 +24,7 @@ export function parseRoute(rawPath: string): Route {
   if (path.length > 1) path = path.replace(/\/+$/, '') || '/';
 
   if (path === '/') return { page: 'home', path };
+  if (path === '/staff' || path.startsWith('/staff/')) return { page: 'staff', path };
   if (path === '/building-materials') return { page: 'materials', path };
   const match = path.match(/^\/building-materials\/([a-z0-9-]+)$/);
   if (match && findProduct(match[1])) return { page: 'product', path, slug: match[1] };
