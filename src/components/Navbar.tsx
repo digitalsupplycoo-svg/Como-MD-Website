@@ -62,6 +62,7 @@ export default function Navbar() {
   const links = [
     { label: ui.nav.projects, to: '/#projects' },
     { label: ui.nav.contact, to: '/#contact' },
+    { label: 'Staff login', to: '/staff' },
   ];
 
   return (
