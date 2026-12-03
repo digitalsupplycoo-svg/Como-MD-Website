@@ -44,7 +44,7 @@
     },
     {
       "source": "/staff/:path+",
-      "destination": "/staff/index.html"
+      "destination": "/staff"
     }
   ]
 }
