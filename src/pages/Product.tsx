@@ -44,7 +44,7 @@ export default function Product({ slug }: { slug: string }) {
         />
 
         <header className="mt-6 max-w-3xl">
-          <p className="text-[11px] uppercase tracking-[0.2em] text-[#191919]/65 font-medium">{groupName(product.group)}</p>
+          <p className="text-xs text-[#191919]/65 font-medium">{groupName(product.group)}</p>
           <h1 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.08] tracking-tight text-[#191919]">
             {product.name}
           </h1>

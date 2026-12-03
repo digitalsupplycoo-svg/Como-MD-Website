@@ -18,7 +18,7 @@ export const ui = {
     eyebrowA: 'Building materials supplier',
     eyebrowB: 'Abu Dhabi',
     titleA: 'Quality materials,',
-    titleB: 'delivered on time.',
+    titleB: 'delivered on time',
     lead: 'Building materials, consumables, hardware, hand tools and safety equipment — supplied from Musaffah to construction sites across Abu Dhabi.',
     cta: 'Request a Quotation',
     materialsLink: 'Browse building materials',

@@ -13,11 +13,11 @@ export default function ProductCard({ product }: { product: Product }) {
           img={product.images[0]}
          
           sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          className="h-full w-full object-cover"
         />
       </Link>
       <div className="flex flex-1 flex-col p-5 sm:p-6">
-        <p className="text-[11px] uppercase tracking-[0.2em] text-[#191919]/65 font-medium">
+        <p className="text-xs text-[#191919]/65 font-medium">
           {groupName(product.group)}
         </p>
         <h3 className="mt-2 font-serif text-xl sm:text-2xl font-normal leading-snug tracking-tight text-[#191919]">

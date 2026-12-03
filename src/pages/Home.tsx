@@ -12,7 +12,9 @@ export default function Home() {
         <BoomerangVideoBg />
 
         <div className="relative z-10 flex flex-col items-center text-center pt-24 sm:pt-26 md:pt-32 px-4 sm:px-6">
-          <p className="text-[11px] uppercase tracking-[0.2em] text-[#191919]/65 font-medium">
+          {/* soft white mask so the copy reads over the drawing's linework */}
+          <div aria-hidden="true" className="absolute inset-x-0 top-16 bottom-0 -z-10 bg-[radial-gradient(closest-side,rgba(255,255,255,0.9),rgba(255,255,255,0.6)_60%,transparent)]" />
+          <p className="text-xs text-[#191919]/65 font-medium">
             <span>{h.eyebrowA}</span>
             <span className="hidden min-[390px]:inline"> · </span>
             <span className="block min-[390px]:inline">{h.eyebrowB}</span>
@@ -22,7 +24,7 @@ export default function Home() {
             <br />
             {h.titleB}
           </h1>
-          <p className="max-w-sm sm:max-w-md mt-5 sm:mt-6 md:mt-8 text-sm md:text-base text-[#191919]/70 leading-relaxed">
+          <p className="max-w-sm sm:max-w-md mt-5 sm:mt-6 md:mt-8 text-sm md:text-base text-[#191919]/80 leading-relaxed">
             {h.lead}
           </p>
           <div className="mt-6 sm:mt-8 md:mt-10 flex flex-col items-center gap-3 sm:flex-row">

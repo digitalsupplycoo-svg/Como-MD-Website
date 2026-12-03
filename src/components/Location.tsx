@@ -5,7 +5,7 @@ import WhatsAppIcon from './WhatsAppIcon';
 
 export default function Location() {
   const c = ui.contact;
-  const dt = 'text-[11px] uppercase tracking-[0.2em] text-[#191919]/65 font-medium';
+  const dt = 'text-xs text-[#191919]/65 font-medium';
 
   return (
     <section id="contact" aria-labelledby="contact-title" className="border-t border-gray-200 bg-[#F4F3F3]">
@@ -111,7 +111,7 @@ export default function Location() {
                 {c.directions}
                 <ArrowRight
                   aria-hidden="true"
-                  className="w-4 h-4 text-gray-400 transition-all duration-200 group-hover:text-gray-700 group-hover:translate-x-0.5"
+                  className="w-4 h-4 text-gray-400 transition-[color,transform] duration-200 group-hover:text-gray-700 group-hover:translate-x-0.5"
                 />
               </a>
             </div>

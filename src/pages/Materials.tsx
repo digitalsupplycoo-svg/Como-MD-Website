@@ -33,7 +33,7 @@ export default function Materials() {
         />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-black/80 via-black/55 to-black/20" />
         <div className="mx-auto max-w-6xl px-6 sm:px-10 md:px-14 py-16 sm:py-24 md:py-28 text-white">
-          <p className="text-[11px] uppercase tracking-[0.2em] text-white/70 font-medium">{m.eyebrow}</p>
+          <p className="text-xs text-white/70 font-medium">{m.eyebrow}</p>
           <h1 className="mt-4 max-w-3xl font-serif text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.08] tracking-tight">
             {m.title}
           </h1>

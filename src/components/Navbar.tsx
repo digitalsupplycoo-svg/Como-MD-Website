@@ -129,7 +129,7 @@ export default function Navbar() {
             <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-5">
               {groups.map((group) => (
                 <div key={group.id}>
-                  <p className="text-[11px] uppercase tracking-[0.2em] text-[#191919]/65 font-medium">{group.name}</p>
+                  <p className="text-xs text-[#191919]/65 font-medium">{group.name}</p>
                   <ul className="mt-3 space-y-2">
                     {products
                       .filter((p) => p.group === group.id)

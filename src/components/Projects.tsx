@@ -7,7 +7,7 @@ export default function Projects() {
       <div className="mx-auto max-w-6xl px-6 sm:px-10 md:px-14 py-14 sm:py-20 md:py-28">
         <div className="grid gap-5 sm:gap-8 md:grid-cols-2 md:gap-16">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.2em] text-[#191919]/65 font-medium">{ui.projects.eyebrow}</p>
+            <p className="text-xs text-[#191919]/65 font-medium">{ui.projects.eyebrow}</p>
             <h2
               id="projects-title"
               className="mt-3 font-serif font-normal text-3xl sm:text-4xl md:text-5xl leading-tight tracking-tight text-[#191919]"
