@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ButtonHTMLAttributes, type InputHTMLAttributes, type ReactNode, type SelectHTMLAttributes } from 'react';
-import { X } from 'lucide-react';
+import { Eye, EyeOff, X } from 'lucide-react';
 
 export const ink = '#191919';
 export const blue = '#2F56B4';
@@ -34,7 +34,26 @@ export function Field({ label, error, hint, children }: { label: string; error?:
   );
 }
 
-export const Input = (props: InputHTMLAttributes<HTMLInputElement>) => <input {...props} className={`${field} ${props.className ?? ''}`} />;
+export function Input(props: InputHTMLAttributes<HTMLInputElement>) {
+  const [shown, setShown] = useState(false);
+  const isPassword = props.type === 'password';
+  const input = <input {...props} type={isPassword && shown ? 'text' : props.type} className={`${field} ${isPassword ? 'pr-11' : ''} ${props.className ?? ''}`} />;
+  if (!isPassword) return input;
+  return (
+    <span className="relative block">
+      {input}
+      <button
+        type="button"
+        onClick={() => setShown((s) => !s)}
+        aria-label={shown ? 'Hide password' : 'Show password'}
+        aria-pressed={shown}
+        className="absolute inset-y-0 right-0 grid w-11 place-items-center text-[#191919]/55 hover:text-[#191919]"
+      >
+        {shown ? <EyeOff className="h-4 w-4" aria-hidden="true" /> : <Eye className="h-4 w-4" aria-hidden="true" />}
+      </button>
+    </span>
+  );
+}
 export const Select = (props: SelectHTMLAttributes<HTMLSelectElement>) => <select {...props} className={`${field} ${props.className ?? ''}`} />;
 
 const tones = {
